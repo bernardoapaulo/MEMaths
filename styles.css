@@ -377,3 +377,6 @@ a{color:var(--navy)}
   .author__body .eyebrow,.author__body h2,.author__role{text-align:left}
   .author__line{margin-left:0}
 }
+.author__media{overflow:hidden;border-radius:50%;width:120px;height:120px}
+.author__photo{object-position:50% 30%;transform:scale(1.7);transform-origin:50% 36.5%}
+@media (min-width:900px){.author__media{width:220px;height:220px}}

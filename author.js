@@ -7,7 +7,7 @@
 const AUTHOR = {
   name: "Eric Paul",
   role: "Maths Teacher & Educator",
-  photo: null,
+  photo: "assets/author.webp",
   paragraphs: [
     "With a passion for mathematics and a commitment to helping students succeed, Eric Paul believes every student has the potential to excel in Maths with the right guidance and learning strategies.",
     "As a Maths teacher, Eric understands the challenges students face when preparing for their GCSE exams. His goal is to make complex topics easier to understand, simplify revision, and help students develop the confidence and skills they need to achieve their best results.",
