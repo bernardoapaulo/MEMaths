@@ -282,6 +282,27 @@ const SHOW_PLACEHOLDERS = false;
     els.forEach(e => io.observe(e));
   }
 
+  /* ---------- Author section (data in author.js) ---------- */
+  function renderAuthor() {
+    const sec = $("#about"), card = $("#author-card");
+    if (!sec || !card || typeof AUTHOR === "undefined" || !AUTHOR || !AUTHOR.name) return;
+    const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
+    const media = el("div", "author__media");
+    const initials = AUTHOR.name.split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+    const avatar = () => { const a = el("div", "author__avatar", initials); a.setAttribute("role", "img"); a.setAttribute("aria-label", AUTHOR.name); return a; };
+    if (AUTHOR.photo) {
+      const img = el("img", "author__photo"); img.src = AUTHOR.photo; img.width = 220; img.height = 220; img.loading = "lazy";
+      img.alt = AUTHOR.name + ", " + AUTHOR.role;
+      img.addEventListener("error", () => { media.replaceChildren(avatar()); }, { once: true });
+      media.appendChild(img);
+    } else media.appendChild(avatar());
+    const body = el("div", "author__body");
+    body.append(el("p", "eyebrow", "Meet the author"), el("h2", "", "Meet " + AUTHOR.name), el("p", "author__role", AUTHOR.role), el("hr", "author__line"));
+    (AUTHOR.paragraphs || []).forEach(p => body.appendChild(el("p", "", p)));
+    card.append(media, body);
+    sec.hidden = false;
+  }
+
   /* ---------- Init ---------- */
   renderConfig();
   applyPlaceholders();
@@ -290,6 +311,7 @@ const SHOW_PLACEHOLDERS = false;
   bindCheckout();
   observers();
   renderTestimonials();
+  renderAuthor();
   initCarousels();
   reveal();
 

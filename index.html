@@ -398,15 +398,11 @@
   </div>
 </section>
 
-<!-- 4.12 About -->
-<section class="section section--tight" id="about">
-  <div class="container narrow">
-    <!-- REPLACE with real author name, background and photo. Do not invent credentials. -->
-    <div class="placeholder-block" data-placeholder="true" hidden>
-      <h2>About the author</h2>
-      <p>Author name, background and photo go here.</p>
-    </div>
-    <p class="center about">Made by <span data-brand>Marks Engine Maths</span>, an independent study-resource publisher.</p>
+<!-- 4.12 Author (rendered from author.js) -->
+<section class="section" id="about" hidden>
+  <div class="container">
+    <article class="author-card" id="author-card"></article>
+    <p class="proof-note">Independent study resource. Not affiliated with or endorsed by any exam board.</p>
   </div>
 </section>
 
@@ -495,6 +491,7 @@
 </div>
 
 <script src="testimonials.js" defer></script>
+<script src="author.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
