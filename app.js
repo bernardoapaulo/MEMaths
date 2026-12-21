@@ -6,9 +6,9 @@ const SUPPORT_EMAIL = "support@YOURDOMAIN.com";     // Contact link. REPLACE.
 
 // One checkout URL per package. REPLACE before launch.
 const CHECKOUT = {
-  starter:  "https://CHECKOUT_URL_STARTER",   // €6.90
-  booster:  "https://CHECKOUT_URL_BOOSTER",   // €9.90
-  complete: "https://CHECKOUT_URL_COMPLETE"   // €14.90
+  starter:  "https://pay.hotmart.com/H109055017H?checkoutMode=10",   // €6.90
+  booster:  "https://pay.hotmart.com/X109102505E?checkoutMode=10",   // €9.90
+  complete: "https://pay.hotmart.com/W109102934K?checkoutMode=10"   // €14.90
 };
 
 // Prices are rendered from here everywhere on the page.
